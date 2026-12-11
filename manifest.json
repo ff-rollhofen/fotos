@@ -1,0 +1,151 @@
+{
+  "format": "open-object-photos/1",
+  "publisher": "Freiwillige Feuerwehr Rollhofen",
+  "contact": "feuerwehr@rollhofen.de",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "imprintUrl": "https://www.rollhofen.de/impressum/",
+  "privacyUrl": "https://www.rollhofen.de/datenschutz/",
+  "zoom": 18,
+  "bbox": [
+    11.039669,
+    49.429,
+    11.360794,
+    49.574
+  ],
+  "updated": "2026-12-11T18:55:55Z",
+  "cells": {
+    "139110/89547": {
+      "fire_hydrant": 1
+    },
+    "139111/89546": {
+      "fire_hydrant": 1
+    },
+    "139112/89543": {
+      "fire_hydrant": 1
+    },
+    "139112/89545": {
+      "fire_hydrant": 2
+    },
+    "139112/89546": {
+      "fire_hydrant": 1
+    },
+    "139113/89544": {
+      "fire_hydrant": 1
+    },
+    "139113/89545": {
+      "fire_hydrant": 2
+    },
+    "139114/89540": {
+      "fire_hydrant": 1
+    },
+    "139115/89542": {
+      "fire_hydrant": 2
+    },
+    "139120/89543": {
+      "fire_hydrant": 1
+    },
+    "139295/89462": {
+      "fire_hydrant": 1
+    },
+    "139313/89439": {
+      "defibrillator": 1
+    },
+    "139320/89419": {
+      "fire_hydrant": 1
+    },
+    "139321/89417": {
+      "fire_hydrant": 1
+    },
+    "139322/89419": {
+      "fire_hydrant": 2
+    },
+    "139322/89420": {
+      "fire_hydrant": 1
+    },
+    "139323/89419": {
+      "fire_hydrant": 2
+    },
+    "139324/89419": {
+      "fire_hydrant": 1
+    },
+    "139324/89420": {
+      "fire_hydrant": 2
+    },
+    "139325/89420": {
+      "fire_hydrant": 1
+    },
+    "139326/89419": {
+      "fire_hydrant": 1
+    },
+    "139326/89420": {
+      "fire_hydrant": 1
+    },
+    "139326/89421": {
+      "fire_hydrant": 2
+    },
+    "139326/89423": {
+      "fire_hydrant": 2
+    },
+    "139326/89424": {
+      "fire_hydrant": 2
+    },
+    "139327/89416": {
+      "fire_hydrant": 1
+    },
+    "139327/89417": {
+      "fire_hydrant": 2
+    },
+    "139327/89418": {
+      "fire_hydrant": 2
+    },
+    "139327/89419": {
+      "fire_hydrant": 2
+    },
+    "139327/89420": {
+      "fire_hydrant": 5
+    },
+    "139327/89421": {
+      "fire_hydrant": 2,
+      "fire_station": 1
+    },
+    "139327/89422": {
+      "fire_hydrant": 3
+    },
+    "139328/89394": {
+      "fire_hydrant": 1,
+      "defibrillator": 1
+    },
+    "139328/89420": {
+      "fire_hydrant": 2
+    },
+    "139329/89420": {
+      "fire_hydrant": 2,
+      "suction_point": 1
+    },
+    "139329/89436": {
+      "defibrillator": 1
+    },
+    "139330/89420": {
+      "fire_hydrant": 1
+    },
+    "139331/89404": {
+      "defibrillator": 1
+    },
+    "139332/89385": {
+      "fire_hydrant": 1
+    },
+    "139332/89405": {
+      "fire_hydrant": 3
+    },
+    "139333/89404": {
+      "fire_hydrant": 1
+    },
+    "139333/89416": {
+      "fire_hydrant": 1
+    },
+    "139344/89420": {
+      "fire_hydrant": 1
+    }
+  }
+}
